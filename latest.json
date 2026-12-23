@@ -1,11 +1,11 @@
 {
-  "version": "0.12.0",
-  "notes": "Khu luyện từ A2 tới C2, bậc C2 trong Xếp mức, mục Góp ý. Từ bản này app tự báo khi có bản mới.",
-  "apk": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.12.0-Android.apk",
+  "version": "0.13.0",
+  "notes": "Thêm mảng TOEIC Nghe và Đọc: cách làm từng Part, ngữ pháp, từ vựng, câu luyện và đề rút gọn, rồi dẫn sang Study4 để làm đề.",
+  "apk": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.13.0-Android.apk",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSlFTYlFJUS9wWWFWNjRNTk0rOXJhcUdJbXU0UjFoTnQ0d044WjY4Y3lvL0NDUWNDZGgwUnQ4MU83THdUYWRjcDBmOUg4RWNlQTRlcU5DajZIWEx1OTBEQXlYNTRzOXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg5ODg1CWZpbGU6VkhvYW5FbmdsaXNoXzAuMTIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4wCjVta0R2dy9KeWdldElQYzBGNG1HN0tTZnhBUC9WcXdLTjlkSkpnNWlmaC9hMUo4anpxNkkwNGhjUEZpTTdYdXZnY0NmQytMRkl1SFQvTnU2SFoxakJBPT0K",
-      "url": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.12.0-Windows.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSlFTYlFJUS9wWVdydE5zNHhxWGZkak5zQ29qMjFBY2t3TXVUbExianY2bDkyV3hNOFV0eDFrSWxGMFd4T05RMHFBTktmT3lZSngwMUhGaTd3Q0ozcDJsRDYyajVnNmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkyMjYwCWZpbGU6VkhvYW5FbmdsaXNoXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wClExYTc5NXhBaDBmVEJCaUNma0JFZEpocHVEM1RNOXFBZ05yeTdqNGR6ZnllN2V0VFZ0SUFhYmJsc0JsbWx1VFg1aFRYckQ4cE1MUmRWc284bkJpUkRRPT0K",
+      "url": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.13.0-Windows.exe"
     }
   }
 }
