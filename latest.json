@@ -1,11 +1,11 @@
 {
-  "version": "0.16.0",
-  "notes": "Bài mở đầu cho người mới: chào hỏi, câu cứu nguy, số và giờ. 50 tình huống trò chuyện đời sống. Mục nào cũng học theo bốn bước: thử trước, hiểu ra, luyện, dùng.",
-  "apk": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.16.0-Android.apk",
+  "version": "0.17.0",
+  "notes": "Đặt câu xong bấm Chữa câu để biết đúng hay sai. Từ vựng học kiểu lật thẻ, app hẹn ngày hỏi lại. Dễ nhầm có thêm phần bản chất, tình huống thật và câu sửa lỗi. Nền mới: đồi cây lớn dần theo ngày học.",
+  "apk": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.17.0-Android.apk",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSlFTYlFJUS9wWVZtbEN4Mk5NRUJKY2JjM21abTNRRDI2M05GVER6Ty9CdlQzbDNZdDUzLzhaTVY0SUJuTitQVTlpNUpna0VZRUtoeU9Mc0dqQnVyaHFENnJUaFVnSnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDEyMzY4CWZpbGU6VkhvYW5FbmdsaXNoXzAuMTYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNi4wCk92akVISk5haFV3MWNlTTMrMjZPRmlsZWdjdmt1UmdIN2NtTnp3MG4rQnBYTlRjTmpIMkJHSWtQVzAvaWo5VHMvTUNkdXVIbnM4MVJBRUZ3cExzSUR3PT0K",
-      "url": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.16.0-Windows.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSlFTYlFJUS9wWWJyTWNLb3BtLzJudS9mUU5HT1lnQmdad2VzUFZnUjJvQTg0SGl0d3N5ZDJteHhNUjF0VlZlRjdXdVIrKzNWVm9RV05lWU16S1VVc0NhemlHNzU0Y1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1NzQ5CWZpbGU6VkhvYW5FbmdsaXNoXzAuMTcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4wCmdDcGFtVThVMGNpUURzdmo3UmUrNUUzZnpRVUwwTlFWY3JTZ09vRGRoR0t3bDV0NU5sUGZDYjFBMk9yajB5Qm9BYjBVd3NoOEQ4WkhYeTdJT2x4YUFRPT0K",
+      "url": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.17.0-Windows.exe"
     }
   }
 }
