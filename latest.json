@@ -1,11 +1,11 @@
 {
-  "version": "0.15.0",
-  "notes": "Mục Dễ nhầm học trên bảng xanh: đoán trước, xem giải thích từng dòng, gạch mẹo sai, rồi làm câu mới. Thêm 37 nhóm, có make và do, most, almost, mostly.",
-  "apk": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.15.0-Android.apk",
+  "version": "0.16.0",
+  "notes": "Bài mở đầu cho người mới: chào hỏi, câu cứu nguy, số và giờ. 50 tình huống trò chuyện đời sống. Mục nào cũng học theo bốn bước: thử trước, hiểu ra, luyện, dùng.",
+  "apk": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.16.0-Android.apk",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSlFTYlFJUS9wWVVQVTBnSHNCQy9vNWtEbEVDY3pRQXNmcE5Jc2JORTU1NDgzR3c2NldORXB6citYVGhqbVZPUWxuMFhrcmNLL0JMbFVLOHRwaC9aMWE4UW5HcE5BbHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA0NzYzCWZpbGU6VkhvYW5FbmdsaXNoXzAuMTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4wCnJ2Tk5FZStMTUZzNkJjQjFJR0xLQlVGbEdmeTU0WkIxUC8wRUdLL0wvYWZaU0s0SXl4SU1LTSs0c0JFdGFMUjZvYUF6ZWJkcm9WTnFlK2FDb0xrdkRBPT0K",
-      "url": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.15.0-Windows.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSlFTYlFJUS9wWVZtbEN4Mk5NRUJKY2JjM21abTNRRDI2M05GVER6Ty9CdlQzbDNZdDUzLzhaTVY0SUJuTitQVTlpNUpna0VZRUtoeU9Mc0dqQnVyaHFENnJUaFVnSnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDEyMzY4CWZpbGU6VkhvYW5FbmdsaXNoXzAuMTYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNi4wCk92akVISk5haFV3MWNlTTMrMjZPRmlsZWdjdmt1UmdIN2NtTnp3MG4rQnBYTlRjTmpIMkJHSWtQVzAvaWo5VHMvTUNkdXVIbnM4MVJBRUZ3cExzSUR3PT0K",
+      "url": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.16.0-Windows.exe"
     }
   }
 }
