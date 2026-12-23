@@ -1,11 +1,11 @@
 {
-  "version": "0.13.0",
-  "notes": "Thêm mảng TOEIC Nghe và Đọc: cách làm từng Part, ngữ pháp, từ vựng, câu luyện và đề rút gọn, rồi dẫn sang Study4 để làm đề.",
-  "apk": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.13.0-Android.apk",
+  "version": "0.13.1",
+  "notes": "Thêm 12 ảnh nền mới. Làm bài đạt 80% trở lên sẽ có một ảnh ngẫu nhiên hiện ra chúc mừng.",
+  "apk": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.13.1-Android.apk",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSlFTYlFJUS9wWVdydE5zNHhxWGZkak5zQ29qMjFBY2t3TXVUbExianY2bDkyV3hNOFV0eDFrSWxGMFd4T05RMHFBTktmT3lZSngwMUhGaTd3Q0ozcDJsRDYyajVnNmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkyMjYwCWZpbGU6VkhvYW5FbmdsaXNoXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wClExYTc5NXhBaDBmVEJCaUNma0JFZEpocHVEM1RNOXFBZ05yeTdqNGR6ZnllN2V0VFZ0SUFhYmJsc0JsbWx1VFg1aFRYckQ4cE1MUmRWc284bkJpUkRRPT0K",
-      "url": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.13.0-Windows.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSlFTYlFJUS9wWVNXMTRvVjcwY1BtUk1NWlJWSXBhZ25ldnAwSFljVHQwSWo3VndPZkhsaVJocnpYV0xSc0RzQUZXN3BFZzZwRHE4ZGp2T3BTeEg4SnVPcVk2WTlEbmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkzNjQxCWZpbGU6VkhvYW5FbmdsaXNoXzAuMTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4xCjFJQ2o2WnUrU1BROEdrV0RoUlFDTmJLR0p3SVVmSW90QVdXcmlUK3grc1BqYzhZT2p4ZHBPR0hITDZVR3pFMHQrNDNFd2V1U0lBOUE3Y09jMWQyekFnPT0K",
+      "url": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.13.1-Windows.exe"
     }
   }
 }
