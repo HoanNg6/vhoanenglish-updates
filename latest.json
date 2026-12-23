@@ -1,11 +1,11 @@
 {
-  "version": "0.17.0",
-  "notes": "Đặt câu xong bấm Chữa câu để biết đúng hay sai. Từ vựng học kiểu lật thẻ, app hẹn ngày hỏi lại. Dễ nhầm có thêm phần bản chất, tình huống thật và câu sửa lỗi. Nền mới: đồi cây lớn dần theo ngày học.",
-  "apk": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.17.0-Android.apk",
+  "version": "0.18.0",
+  "notes": "Thẻ từ vựng có hình minh họa cho cả 205 từ và cụm từ, có nghĩa tiếng Việt, câu dịch và nút nghe riêng từng từ, từng câu. Thêm vài câu vui khi trả lời đúng hoặc sai.",
+  "apk": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.18.0-Android.apk",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSlFTYlFJUS9wWWJyTWNLb3BtLzJudS9mUU5HT1lnQmdad2VzUFZnUjJvQTg0SGl0d3N5ZDJteHhNUjF0VlZlRjdXdVIrKzNWVm9RV05lWU16S1VVc0NhemlHNzU0Y1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1NzQ5CWZpbGU6VkhvYW5FbmdsaXNoXzAuMTcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4wCmdDcGFtVThVMGNpUURzdmo3UmUrNUUzZnpRVUwwTlFWY3JTZ09vRGRoR0t3bDV0NU5sUGZDYjFBMk9yajB5Qm9BYjBVd3NoOEQ4WkhYeTdJT2x4YUFRPT0K",
-      "url": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.17.0-Windows.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSlFTYlFJUS9wWVpaSzk5VW0yT3loUmlxcmphMVI4cjRYL2c4cVBNVmE1a1pGK0FDVTh4M1FrdFdjdDEvT2RaOFBPbXphVzRkOWRVekpsT1VJcFZuTWpFdzJIdGJKY3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM3NzY4CWZpbGU6VkhvYW5FbmdsaXNoXzAuMTguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOC4wCjdsWk9xK044TWtweldneVhmNzREVG9SQ1JPamFNbm9Yd24yWFFEVWFLVEFBK0tjOXN6V1lzVUtnUlJ5YlhzdXlhbjlmN3pJUmp4UlI1eHc5cXVNM0JnPT0K",
+      "url": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.18.0-Windows.exe"
     }
   }
 }
