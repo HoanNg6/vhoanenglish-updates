@@ -1,11 +1,11 @@
 {
-  "version": "0.13.1",
-  "notes": "Thêm 12 ảnh nền mới. Làm bài đạt 80% trở lên sẽ có một ảnh ngẫu nhiên hiện ra chúc mừng.",
-  "apk": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.13.1-Android.apk",
+  "version": "0.14.0",
+  "notes": "Chọn độ khó từ mới bắt đầu tới C2. Thêm 72 nhóm từ dễ nhầm, 72 cụm từ đi với nhau và 40 câu người Việt hay nói sai.",
+  "apk": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.14.0-Android.apk",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSlFTYlFJUS9wWVNXMTRvVjcwY1BtUk1NWlJWSXBhZ25ldnAwSFljVHQwSWo3VndPZkhsaVJocnpYV0xSc0RzQUZXN3BFZzZwRHE4ZGp2T3BTeEg4SnVPcVk2WTlEbmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkzNjQxCWZpbGU6VkhvYW5FbmdsaXNoXzAuMTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4xCjFJQ2o2WnUrU1BROEdrV0RoUlFDTmJLR0p3SVVmSW90QVdXcmlUK3grc1BqYzhZT2p4ZHBPR0hITDZVR3pFMHQrNDNFd2V1U0lBOUE3Y09jMWQyekFnPT0K",
-      "url": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.13.1-Windows.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSlFTYlFJUS9wWWQwYk9IdzRWRzdMM3lualNiZ0Rxb0t1eWFkaFh2Wi8rNG1MbUdsaXpsNkJ3UTNjMkNVck1aWFVQSnhLU1dzYjJQU2VxTFhUVEluQk5DM01nWTVsQXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAzNjA3CWZpbGU6VkhvYW5FbmdsaXNoXzAuMTQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4wCkg4cXdueTBsM3MrMjhua2J4cXZrZytSMGYyRnkrdjJxdElBSlYvSksxNEhIejM1dDZQbm5oWFlZcnhxbWw4b3RwemJjSlZYZTlybXR1d0YzZ1FpNEFRPT0K",
+      "url": "https://raw.githubusercontent.com/HoanNg6/vhoanenglish-updates/main/VHoanEnglish-0.14.0-Windows.exe"
     }
   }
 }
